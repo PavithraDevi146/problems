@@ -63,6 +63,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0088-merge-sorted-array](https://github.com/PavithraDevi146/problems/tree/main/Java/Easy/0088-merge-sorted-array/) | Easy |
 | [0151-reverse-words-in-a-string](https://github.com/PavithraDevi146/problems/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/PavithraDevi146/problems/tree/master/0189-rotate-array) |
+| [0392-is-subsequence](https://github.com/PavithraDevi146/problems/tree/master/0392-is-subsequence) |
 | [1332-remove-palindromic-subsequences](https://github.com/PavithraDevi146/problems/tree/master/1332-remove-palindromic-subsequences) |
 ## Sorting
 |  |
@@ -100,6 +101,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0055-jump-game](https://github.com/PavithraDevi146/problems/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PavithraDevi146/problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/PavithraDevi146/problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0392-is-subsequence](https://github.com/PavithraDevi146/problems/tree/master/0392-is-subsequence) |
 ## Greedy
 |  |
 | ------- |
@@ -134,6 +136,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0014-longest-common-prefix](https://github.com/PavithraDevi146/problems/tree/master/0014-longest-common-prefix) |
 | [0058-length-of-last-word](https://github.com/PavithraDevi146/problems/tree/master/0058-length-of-last-word) |
 | [0151-reverse-words-in-a-string](https://github.com/PavithraDevi146/problems/tree/master/0151-reverse-words-in-a-string) |
+| [0392-is-subsequence](https://github.com/PavithraDevi146/problems/tree/master/0392-is-subsequence) |
 | [1332-remove-palindromic-subsequences](https://github.com/PavithraDevi146/problems/tree/master/1332-remove-palindromic-subsequences) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/PavithraDevi146/problems/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 ## Trie
