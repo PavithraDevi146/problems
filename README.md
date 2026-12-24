@@ -44,6 +44,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0135-candy](https://github.com/PavithraDevi146/problems/tree/master/0135-candy) |
 | [0169-majority-element](https://github.com/PavithraDevi146/problems/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/PavithraDevi146/problems/tree/master/0189-rotate-array) |
+| [0217-contains-duplicate](https://github.com/PavithraDevi146/problems/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/PavithraDevi146/problems/tree/master/0238-product-of-array-except-self) |
 | [0274-h-index](https://github.com/PavithraDevi146/problems/tree/master/0274-h-index) |
 | [1051-height-checker](https://github.com/PavithraDevi146/problems/tree/master/1051-height-checker) |
@@ -70,6 +71,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0088-merge-sorted-array](https://github.com/PavithraDevi146/problems/tree/main/Java/Easy/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/PavithraDevi146/problems/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/PavithraDevi146/problems/tree/master/0217-contains-duplicate) |
 | [0274-h-index](https://github.com/PavithraDevi146/problems/tree/master/0274-h-index) |
 | [1051-height-checker](https://github.com/PavithraDevi146/problems/tree/master/1051-height-checker) |
 | [1331-rank-transform-of-an-array](https://github.com/PavithraDevi146/problems/tree/master/1331-rank-transform-of-an-array) |
@@ -81,6 +83,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0013-roman-to-integer](https://github.com/PavithraDevi146/problems/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/PavithraDevi146/problems/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/PavithraDevi146/problems/tree/master/0217-contains-duplicate) |
 | [1331-rank-transform-of-an-array](https://github.com/PavithraDevi146/problems/tree/master/1331-rank-transform-of-an-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/PavithraDevi146/problems/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/PavithraDevi146/problems/tree/master/3718-smallest-missing-multiple-of-k) |
