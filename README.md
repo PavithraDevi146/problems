@@ -18,6 +18,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0009-palindrome-number](https://github.com/PavithraDevi146/problems/tree/main/Python/Easy/0009-palindrome-number/) | Easy |
 | [0013-roman-to-integer](https://github.com/PavithraDevi146/problems/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/PavithraDevi146/problems/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/PavithraDevi146/problems/tree/master/0319-bulb-switcher) |
 | [0728-self-dividing-numbers](https://github.com/PavithraDevi146/problems/tree/master/0728-self-dividing-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/PavithraDevi146/problems/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/PavithraDevi146/problems/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -173,4 +174,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/PavithraDevi146/problems/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/PavithraDevi146/problems/tree/master/3894-traffic-signal-color) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/PavithraDevi146/problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
