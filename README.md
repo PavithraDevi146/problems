@@ -28,6 +28,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3870-count-commas-in-range](https://github.com/PavithraDevi146/problems/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/PavithraDevi146/problems/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/PavithraDevi146/problems/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/PavithraDevi146/problems/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -142,6 +143,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0392-is-subsequence](https://github.com/PavithraDevi146/problems/tree/master/0392-is-subsequence) |
 | [1332-remove-palindromic-subsequences](https://github.com/PavithraDevi146/problems/tree/master/1332-remove-palindromic-subsequences) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/PavithraDevi146/problems/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3894-traffic-signal-color](https://github.com/PavithraDevi146/problems/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -163,4 +165,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/PavithraDevi146/problems/tree/master/1051-height-checker) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/PavithraDevi146/problems/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
